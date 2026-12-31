@@ -1,7 +1,7 @@
 class Alpha < Formula
   desc "CLI tool for managing Patr cloud resources"
   homepage "https://github.com/patr-cloud/patr"
-  version "0.18.0-alpha.231"
+  version "0.18.0-alpha.232"
 
   conflicts_with "cli", because: "both install the patr binary"
   conflicts_with "beta", because: "both install the patr binary"
@@ -11,17 +11,17 @@ class Alpha < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/patr-cloud/patr/releases/download/alpha/patr-darwin-arm64-brew.zip"
-      sha256 "304cac2f83f665bfc8729f46dfa1b7ce74d36a7edce42b3d117f61f07cab7a72"
+      sha256 "8f4cf78b973422e64c62143edfeba7455a8bc72a9f2e8931e1aaafc883f97b73"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/patr-cloud/patr/releases/download/alpha/patr-linux-arm64-brew.tar.gz"
-      sha256 "829ecfdf73f92898e52a699424d041926049cf7d1858091f08526e2a34d40263"
+      sha256 "9f9d145606e530285ed58c411f6a19e16497013a79b71a27258e3db012edb6d0"
     else
       url "https://github.com/patr-cloud/patr/releases/download/alpha/patr-linux-amd64-brew.tar.gz"
-      sha256 "0788e4d9dec7f6d2e148f2c1b76353f0b1504e9a46053cfd70fefcb55856ebb3"
+      sha256 "771698c6b7b0925beb8770e689839c5541a9e7b90d7d89ca2bbfed9e976fc1be"
     end
   end
 
